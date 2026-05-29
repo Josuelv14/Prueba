@@ -30,13 +30,13 @@ Ejecutar el proyecto: ng serve -o
 
 ### Evidencias (Capturas de Pantalla)
 **Página Principal con Listado:**
-![Página Principal](src/assets/Captura%201.png)
+![Página Principal](src/assets/Captura1.png)
 
 **Página de Detalle:**
-![Página de Detalle](src/assets/Captura%202.png)
+![Página de Detalle](src/assets/Captura2.png)
 
 **Caché en LocalStorage:**
-![LocalStorage](src/assets/Captura%203.png)
+![LocalStorage](src/assets/Captura3.png)
 
 Página Principal con Listado:
 
