@@ -28,7 +28,7 @@ Instalar dependencias: npm install
 
 Ejecutar el proyecto: ng serve -o
 
-Evidencias (Capturas de Pantalla)
+### Evidencias (Capturas de Pantalla)
 **Página Principal con Listado:**
 ![Página Principal](src/assets/Captura%201.png)
 
